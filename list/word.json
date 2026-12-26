@@ -19,6 +19,33 @@
     "cover": null,
     "hidden": false,
     "category": "中国考试",
-    "tags": ["大学英语"]
+    "tags": [
+      "大学英语"
+    ]
+  },
+  {
+    "id": 2,
+    "enName": "techwords",
+    "name": "程序员英语",
+    "description": "程序员工作中常见的技术英语词汇",
+    "categoryId": 4,
+    "url": "tech_words.json",
+    "length": 157,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-26 21:40:00.000000",
+    "updatedAt": "2026-12-26 21:40:00.000000",
+    "cover": null,
+    "hidden": false,
+    "category": "代码练习",
+    "tags": [
+      "编程",
+      "IT"
+    ]
   }
 ]

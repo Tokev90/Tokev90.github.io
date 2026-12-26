@@ -25,12 +25,12 @@
   },
   {
     "id": 2,
-    "enName": "techwords",
-    "name": "程序员英语",
-    "description": "程序员工作中常见的技术英语词汇",
+    "enName": "coder",
+    "name": "Coder Dict",
+    "description": "程序员常用计算机词汇 1700 词（Qwerty Learner 词库，无音标）",
     "categoryId": 4,
-    "url": "tech_words.json",
-    "length": 157,
+    "url": "it-words.json",
+    "length": 1700,
     "language": "en",
     "translateLanguage": "zh_CN",
     "version": 1,
@@ -38,13 +38,38 @@
     "isDefault": false,
     "recommended": true,
     "userId": "00000000-0000-0000-0000-000000000001",
-    "createdAt": "2026-12-26 21:40:00.000000",
-    "updatedAt": "2026-12-26 21:40:00.000000",
+    "createdAt": "2026-12-26 22:10:00.000000",
+    "updatedAt": "2026-12-26 22:10:00.000000",
     "cover": null,
     "hidden": false,
     "category": "代码练习",
     "tags": [
       "编程",
+      "IT"
+    ]
+  },
+  {
+    "id": 3,
+    "enName": "itVocabulary",
+    "name": "计算机专用英语",
+    "description": "计算机专业英语 1665 词（带音标与词性）",
+    "categoryId": 4,
+    "url": "itVocabulary.json",
+    "length": 1665,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-26 22:10:00.000000",
+    "updatedAt": "2026-12-26 22:10:00.000000",
+    "cover": null,
+    "hidden": false,
+    "category": "代码练习",
+    "tags": [
+      "计算机",
       "IT"
     ]
   }
